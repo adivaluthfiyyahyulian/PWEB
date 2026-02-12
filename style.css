@@ -1,0 +1,148 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BACKGROUND GLITTER */
+body {
+    height: 100vh;
+    font-family: 'Pacifico', cursive;
+    background:
+        radial-gradient(circle at 20% 30%, rgba(255,255,255,0.6) 2px, transparent 3px),
+        radial-gradient(circle at 80% 40%, rgba(255,255,255,0.5) 2px, transparent 3px),
+        radial-gradient(circle at 50% 70%, rgba(255,255,255,0.4) 2px, transparent 3px),
+        linear-gradient(135deg, #ffd1e8, #ffe6f0, #ffc1dc);
+    background-size: 120px 120px;
+    animation: glitter 8s linear infinite;
+    overflow: hidden;
+}
+
+/* ANIMASI GLITTER */
+@keyframes glitter {
+    from { background-position: 0 0; }
+    to { background-position: 300px 300px; }
+}
+
+/* BUNGA JATUH */
+.flowers span {
+    position: absolute;
+    top: -50px;
+    font-size: 28px;
+    animation: fall 10s linear infinite;
+    opacity: 0.9;
+}
+
+.flowers span:nth-child(1) { left: 5%; animation-delay: 0s; }
+.flowers span:nth-child(2) { left: 15%; animation-delay: 2s; }
+.flowers span:nth-child(3) { left: 30%; animation-delay: 4s; }
+.flowers span:nth-child(4) { left: 45%; animation-delay: 1s; }
+.flowers span:nth-child(5) { left: 60%; animation-delay: 3s; }
+.flowers span:nth-child(6) { left: 75%; animation-delay: 5s; }
+.flowers span:nth-child(7) { left: 90%; animation-delay: 6s; }
+
+@keyframes fall {
+    0% {
+        top: -50px;
+        transform: rotate(0deg);
+    }
+    100% {
+        top: 110%;
+        transform: rotate(360deg);
+    }
+}
+
+/* LOGIN BOX */
+.login-box {
+    width: 320px;
+    background: rgba(255,255,255,0.95);
+    margin: 120px auto;
+    padding: 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 0 30px hotpink;
+    position: relative;
+    z-index: 2;
+}
+
+.login-box h2 {
+    color: #ff4fa3;
+    margin-bottom: 15px;
+}
+
+/* INPUT */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 15px;
+    border: 1px solid pink;
+    font-family: Arial, sans-serif; /* biar mudah dibaca */
+}
+
+/* BUTTON */
+button {
+    margin-top: 10px;
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Pacifico', cursive;
+}
+
+button:hover {
+    background-color: #ff1493;
+}
+
+/* BIODATA BOX */
+.biodata-box {
+    width: 420px;
+    background: rgba(255,255,255,0.95);
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 0 35px hotpink;
+    position: relative;
+    z-index: 2;
+}
+
+.biodata-box h1 {
+    color: #ff4fa3;
+    margin-bottom: 15px;
+}
+
+/* FOTO */
+.foto {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 4px solid pink;
+    margin: 15px 0;
+    object-fit: cover;
+}
+
+/* TEKS */
+p {
+    color: #444;
+    margin: 6px 0;
+    font-family: Arial, sans-serif; /* biar rapi dibaca */
+}
+
+/* TOMBOL LOGOUT */
+.btn {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 10px 30px;
+    background-color: #ff69b4;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.btn:hover {
+    background-color: #ff1493;
+}
